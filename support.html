@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Support · Speicherluft</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Schreib mir, wenn etwas klemmt oder fehlt.">
+<meta name="theme-color" content="#115039">
+<link rel="icon" href="bilder/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="bilder/icon.png">
+<link rel="preload" href="schrift/Caprasimo-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body class="support">
+<header>
+<a class="marke" href="index.html"><img src="bilder/logo.svg" alt="" width="52" height="40">Speicherluft</a>
+<nav aria-label="Seiten"><a href="support.html" aria-current=page>Support</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav>
+</header>
+<main>
+<h1>Support</h1>
+<p class="vorspann">Etwas klemmt oder fehlt? Schreib mir, ich antworte dir per E-Mail.</p>
+<div class="faecher" aria-hidden="true">
+<i style="--n:-1;--f:var(--rot)"><img src="bilder/herbst.svg" alt=""><b>1</b></i>
+<i style="--n:0;--f:var(--gelb)"><img src="bilder/berg.svg" alt=""><b>2</b></i>
+<i style="--n:1;--f:var(--blau)"><img src="bilder/katze.svg" alt=""><b>3</b></i>
+</div>
+<form class="blatt" data-an="nachgedacht.app@gmail.com">
+<label for="thema">Thema</label>
+<select id="thema" name="thema">
+<option>Frage</option>
+<option>Fehler in der App</option>
+<option>Idee</option>
+<option>Kauf und Abo</option>
+<option>Datenschutz</option>
+</select>
+<label for="nachricht">Nachricht</label>
+<textarea id="nachricht" name="nachricht" rows="7" maxlength="5000" required></textarea>
+<button>In der Mail-App öffnen</button>
+<p class="klein">Es öffnet sich eine fertige E-Mail, die du nur noch abschickst. Du kannst mir auch direkt schreiben: <a href="mailto:nachgedacht.app@gmail.com?subject=Speicherluft">nachgedacht.app@gmail.com</a>. Mehr dazu im <a href="datenschutz.html#kontaktformular">Datenschutz</a>.</p>
+</form>
+</main>
+<footer>
+<nav aria-label="Rechtliches und Kontakt"><a href="support.html" aria-current=page>Support</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav>
+<p>© 2026 Mario Kafo</p>
+</footer>
+<script src="formular.js"></script>
+</body>
+</html>
